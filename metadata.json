@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Gemini Multimodal Creative Studio",
+  "description": "An all-in-one creative hub leveraging Gemini 3 and Veo for image generation, video creation, real-time voice interaction, and intelligent content synthesis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
